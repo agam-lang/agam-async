@@ -1,0 +1,13 @@
+[project]
+name = "agam-async"
+version = "0.1.0"
+description = "Async runtime and structured concurrency"
+license = "MIT OR Apache-2.0"
+authors = ["The Agam Language Authors"]
+repository = "https://github.com/agam-lang/agam-async"
+
+[dependencies]
+# Core dependencies will be added as the library develops
+
+[dev-dependencies]
+# Test dependencies

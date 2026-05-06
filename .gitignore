@@ -1,0 +1,23 @@
+# Build
+/target/
+/dist/
+/.agam_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Agam outputs
+*.o
+*.exe
